@@ -1,0 +1,7 @@
+/* src/index.css */
+@import "tailwindcss";
+
+
+::-webkit-scrollbar{
+  width: 0;
+}
