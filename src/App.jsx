@@ -15,7 +15,7 @@ function App() {
   const [loading, setLoading] = useState(false);
 
 
-  const apiKey = "6976c6703a075e948d2b3607f71ea437";
+  const apiKey = import.meta.env.VITE_API_KEY;
 
   const fetchWeather = async (city) => {
 
